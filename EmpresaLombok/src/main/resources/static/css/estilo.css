@@ -1,0 +1,55 @@
+body {
+    font-family: Arial, sans-serif;
+    margin: 20px;
+}
+
+
+h1 {
+    color: #333;
+    text-align: center;
+}
+
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 20px;
+}
+
+
+table, th, td {
+    border: 1px solid #ddd;
+}
+
+
+th, td {
+    padding: 12px;
+    text-align: left;
+}
+
+
+/* Fondo gris claro para las filas pares */
+tbody tr:nth-child(even) {
+    background-color: #f9f9f9;
+}
+
+
+/* Estilo de la cabecera de la tabla */
+th {
+    background-color: #4CAF50;
+    color: white;
+    font-weight: bold;
+}
+
+
+/* Hover en filas */
+tbody tr:hover {
+    background-color: #f1f1f1;
+}
+
+
+/* Ajuste de fuente en celdas */
+td {
+    color: #333;
+    font-size: 14px;
+}
